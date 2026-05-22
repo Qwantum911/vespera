@@ -1,0 +1,25 @@
+# Secrets — never commit
+.env
+
+# Frontend
+frontend/dist/
+frontend/node_modules/
+
+# Backend build artifacts
+backend/masterme/masterme
+backend/masterme/server
+backend/masterme/goose
+
+# Go test cache / coverage
+backend/masterme/coverage_unit/
+*.out
+*.test
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Claude Code session data
+.claude/

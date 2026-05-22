@@ -1,0 +1,14 @@
+# Бинарники
+/bin/
+*.exe
+
+# Env файлы с секретами
+.env
+.env.local
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store

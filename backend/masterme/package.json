@@ -1,0 +1,16 @@
+{
+  "name": "masterme-go-backend-tests",
+  "version": "1.0.0",
+  "private": true,
+  "description": "npm wrapper for Go backend test commands",
+  "scripts": {
+    "test": "DOCKER_HOST=unix:///var/run/docker.sock go test ./... -v",
+    "test:coverage": "DOCKER_HOST=unix:///var/run/docker.sock go test ./... -cover",
+    "test:race": "DOCKER_HOST=unix:///var/run/docker.sock go test ./... -race",
+    "test:e2e": "DOCKER_HOST=unix:///var/run/docker.sock go test ./... -run E2E",
+    "test:all": "npm run test && npm run test:e2e"
+  },
+  "dependencies": {
+    "expo": "^55.0.24"
+  }
+}

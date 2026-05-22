@@ -1,0 +1,9 @@
+-- +goose Up
+ALTER TABLE users
+    ADD COLUMN IF NOT EXISTS name VARCHAR(100),
+    ADD COLUMN IF NOT EXISTS avatar TEXT;
+
+-- +goose Down
+ALTER TABLE users
+    DROP COLUMN IF EXISTS avatar,
+    DROP COLUMN IF EXISTS name;
